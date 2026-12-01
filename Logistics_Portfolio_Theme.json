@@ -1,0 +1,71 @@
+{
+  "name": "Logistics Portfolio",
+  "dataColors": [
+    "#D97706",
+    "#2563EB",
+    "#16A34A",
+    "#7C3AED",
+    "#0D9488",
+    "#DC2626",
+    "#0A1F44",
+    "#FCD34D"
+  ],
+  "background": "#FFFFFF",
+  "foreground": "#0A1F44",
+  "tableAccent": "#D97706",
+  "good": "#00873E",
+  "neutral": "#B07800",
+  "bad": "#D0201A",
+  "visualStyles": {
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#EDF3FC"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    },
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#FFFFFF"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#CBD9EF"
+              }
+            },
+            "radius": 12
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#0A1F44"
+              }
+            },
+            "fontSize": 12
+          }
+        ]
+      }
+    }
+  }
+}
